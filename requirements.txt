@@ -1,0 +1,12 @@
+pandas
+numpy
+seaborn
+matplotlib
+missingno
+scikit-learn
+tensorflow
+xgboost
+mlxtend
+graphviz
+six
+ipython
